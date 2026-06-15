@@ -1,0 +1,27 @@
+{
+  "name": "image-transparent",
+  "version": "1.0.0",
+  "description": "Change a selected image color to transparent and save a new file.",
+  "main": "src/cli.js",
+  "bin": {
+    "image-transparent": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node tests/smoke.test.js"
+  },
+  "keywords": [
+    "image",
+    "transparent",
+    "alpha",
+    "png"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "sharp": "^0.33.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
